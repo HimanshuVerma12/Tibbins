@@ -1,0 +1,19 @@
+{
+    "warningTitle": "Microphone Required",
+    "warningSubtitle": "Please allow microphone access to start recording.",
+    "tab": {
+      "bed": "Bed",
+      "toilet": "Toilet",
+      "record": "Record",
+      "food": "Vegetarian",
+      "notes": "Notebook"
+    },
+    "permissions": {
+      "micDeniedTitle": "Microphone Permission Denied",
+      "micDeniedSubtitle": "You need to enable microphone access from settings."
+    },
+    "modal": {
+      "close": "Close"
+    }
+  }
+  

@@ -1,0 +1,12 @@
+{
+ "Release":"Release to send" ,
+ "Slide":"Slide left",
+ "SwipeModal":{
+     "Swiping":"Get swiping",
+     "SwipingDiscription":"After you record different activities they’ll appear here as cards -you can approve or discard them by swiping right or left.",
+     "Button":"Let's go"
+ },
+ "EmptyScreen":{
+    "EmptyText":"That's all for now!"
+ }
+}
